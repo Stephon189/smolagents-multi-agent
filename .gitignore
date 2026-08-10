@@ -1,0 +1,42 @@
+# Virtual Environment
+multi_agent_venv/
+venv/
+env/
+.venv/
+
+# Gradio cache
+.gradio/
+
+# Environment variables
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Knowledge base documents (add your own PDFs locally)
+knowledge_base/*.pdf
+knowledge_base/*.txt
+knowledge_base/*.docx
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
